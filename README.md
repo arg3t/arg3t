@@ -61,7 +61,7 @@ If you prefer encrypted e-mails, I have a <a href="https://keys.openpgp.org/sear
 <h3 align="left">My GitHub Stats:</h3>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arg3t&layout=compact&theme=tokyonight&hide=scss,html,css&hide_title=true&exclude_repo=MyCity,FoodCloud,yigitcolakoglu.com&langs_count=8" alt="arg3t"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arg3t&layout=compact&theme=tokyonight&hide=scss,html,css,python,js,javascript,makefile&hide_title=true&exclude_repo=MyCity,FoodCloud,yigitcolakoglu.com&langs_count=8" alt="arg3t"/>
 </p>
 
 <!--h3 align="left">Weekly Coding Stats:</h3-->
