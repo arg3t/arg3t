@@ -6,9 +6,7 @@
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=yigitcolakoglu&label=Profile%20views&color=0e75b6&style=flat" alt="yigitcolakoglu" /> </p>
 
-- `whoami`  A second-year masters student in TU Delft
-
-- `pwd` Delft, Netherlands
+- `pwd` Amsterdam, Netherlands
 
 - `ps -a`  A fuckton
 
