@@ -42,21 +42,3 @@ If you prefer encrypted e-mails, I have a <a href="https://keys.openpgp.org/sear
 		<img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" alt="devicon" height="30" width="30" />
 		<a href="https://www.janko.at/Raetsel/Tapa/index.htm"><img align="center" src="https://www.janko.at/Raetsel/Tapa/Regeln-02.gif" alt="tapa" height="28" width="30" /></a>
 </p>
-
-<h3 align="left">Last books I read:</h3>
-<div align="center">
-    <a href="https://www.goodreads.com/user/show/56868698-yi-it-olako-lu">
-        <img src="https://goodreads-readme.vercel.app/api/book?id=56868698" alt="GoodReads reading"/>
-    </a>
-</div>
-
-<h3 align="left">My GitHub Stats:</h3>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arg3t&layout=compact&theme=tokyonight&hide=scss,html,css,python,js,javascript,makefile&hide_title=true&exclude_repo=MyCity,FoodCloud,yigitcolakoglu.com&langs_count=8" alt="arg3t"/>
-</p>
-
-<!--h3 align="left">Weekly Coding Stats:</h3-->
-
-<!--START_SECTION:waka-->
-<!--END_SECTION:waka-->
